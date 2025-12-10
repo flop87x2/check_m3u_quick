@@ -1,0 +1,5 @@
+Flask>=2.0
+flask_sqlalchemy
+aiohttp
+m3u8
+python-dotenv
